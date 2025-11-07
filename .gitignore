@@ -1,0 +1,55 @@
+# Archivos de compilación
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Archivos de usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de Visual Studio
+.vs/
+.vscode/
+_ReSharper.*
+*.csproj.user
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+
+# Paquetes NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Archivos de publicación
+publish/
+
+# Base de datos
+*.mdf
+*.ldf
+App_Data/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# Configuraciones sensibles
+appsettings.Development.json
+appsettings.secrets.json
+*.config
+
+# Archivos de macOS
+.DS_Store
+
+# Archivos de Rider
+.idea/
